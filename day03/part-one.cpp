@@ -14,7 +14,8 @@ int main (int argc, char *argv[]) {
     int best = 0;
     for (unsigned i = 0; i < line.size(); i++) {
       for (unsigned j = i+1; j < line.size(); j++) {
-        
+        //      example if i have line[i] = '3'
+        //      ('3' - '0') -> (51-48, ASCII VALUES) -> 3 
         int s = (line[i] - '0') * 10 + (line[j] - '0');
         
         if (s > best) {
